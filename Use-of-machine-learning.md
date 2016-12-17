@@ -9,3 +9,5 @@ Only the features that bound the fitted line on either side are important (bolde
 
 ## Building the classifier
 So pylinac uses an SVM and we kinda know how it works. How do we go from theory to practice? There are several machine learning libraries out there, but scikit-learn is one of the most popular as well as easiest to use. It allows for simple data input, training, and output. 
+
+First, the images are classified manually. This just means all images are of known types. I.e. all the picket fence images are actually picket fence images, etc. Each image type is given a label or classification. 
